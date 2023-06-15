@@ -5,7 +5,7 @@
 **Docker를 활용한 개발 환경 관리**
 > ➡️ [상세설명](https://kimcno3.github.io/posts/Docker%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B4%80%EB%A6%AC/)
 
-**DB Replication(복제) 구현**
+**DB Replication 구현**
 > ➡️ [상세설명](https://kimcno3.github.io/posts/DB-Replication-%EC%A0%81%EC%9A%A9/)
 
 **스키마 변경을 최소화하는 데이터 모델링에 대한 고민**
