@@ -49,7 +49,7 @@
 **예외 처리에 대한 책임 할당의 고민**
 > ➡️ [상세설명](https://kimcno3.github.io/posts/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC%EC%97%90-%EB%8C%80%ED%95%9C-%EC%B1%85%EC%9E%84-%ED%95%A0%EB%8B%B9%EC%9D%98-%EA%B3%A0%EB%AF%BC/)
 
-**로그인 검증 처리 로직을 구현**
+**로그인 검증 처리 로직 구현**
 > ➡️ [상세설명](https://kimcno3.github.io/posts/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B2%80%EC%A6%9D-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84/)
 
 **로그인 회원의 정보를 가져오기 위한 Resolver 구현**
